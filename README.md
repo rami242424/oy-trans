@@ -17,14 +17,14 @@
 인천공항점에는 외국인 고객이 많습니다. 크루들은 결제, 택스리펀, 액체류 반입 같은 같은 안내를 할 때마다 번역 앱에 문장을 새로 입력했습니다.
 자주 하는 안내를 미리 정해 두고 고객 언어로 바로 보여주면 이 반복을 없앨 수 있다고 봤습니다.
 
-매장에서 일하며 기획부터 배포까지 혼자 맡았고, 크루 88명에게 공유했습니다.
+매장에서 일하며 직접 기획하고 개발해 배포했고, 크루 88명에게 공유했습니다.
 
 ## 화면
 
-| 언어 선택 | 문구 목록 | 고객 화면 |
-| :-: | :-: | :-: |
+|                       언어 선택                       |                       문구 목록                       |                       고객 화면                       |
+| :---------------------------------------------------: | :---------------------------------------------------: | :---------------------------------------------------: |
 | <img src="src/data/screenshots/1.jpeg" width="220" /> | <img src="src/data/screenshots/2.jpeg" width="220" /> | <img src="src/data/screenshots/3.jpeg" width="220" /> |
-| **문구 체인** | **자유 입력 번역** | **매장 지도** |
+|                     **문구 체인**                     |                  **자유 입력 번역**                   |                     **매장 지도**                     |
 | <img src="src/data/screenshots/4.jpeg" width="220" /> | <img src="src/data/screenshots/5.jpeg" width="220" /> | <img src="src/data/screenshots/6.jpeg" width="220" /> |
 
 ## 주요 기능
@@ -48,7 +48,7 @@
 interface Phrase {
   id: string;
   kr: string;
-  translations: { en: string; "zh-Hans": string; ja: string; /* … 14개 언어 */ };
+  translations: { en: string; "zh-Hans": string; ja: string /* … 14개 언어 */ };
   next?: { to: string; label: { [key: string]: string } }[]; // 문구 체인
 }
 ```
@@ -95,13 +95,13 @@ const timer = setTimeout(() => controller.abort(), TIMEOUT_MS); // 10000ms
 
 ## 기술 스택
 
-| 구분 | 사용 |
-| --- | --- |
-| 프레임워크 | React 19, TypeScript |
-| 스타일 | Tailwind CSS 4 |
-| 빌드 | Vite 8 |
-| 외부 API | MyMemory Translation API |
-| 배포 | Netlify (GitHub push 시 자동 배포) |
+| 구분       | 사용                               |
+| ---------- | ---------------------------------- |
+| 프레임워크 | React 19, TypeScript               |
+| 스타일     | Tailwind CSS 4                     |
+| 빌드       | Vite 8                             |
+| 외부 API   | MyMemory Translation API           |
+| 배포       | Netlify (GitHub push 시 자동 배포) |
 
 ## 프로젝트 구조
 
